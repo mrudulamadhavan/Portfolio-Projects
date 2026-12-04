@@ -83,7 +83,7 @@ streamlit run app.py
 - Next steps: add recovery and repayment-timing data for true profit modelling, test calibration over time, and run a fairness review across protected groups.
 
 ## Tech Stack
-Python · pandas · scikit-learn · Altair · Streamlit
+Python · pandas · scikit-learn · Machine Learning · Classification Algorithms(Logistic Regression, Ensemble Models) · Streamlit
 
 ## License
 MIT
