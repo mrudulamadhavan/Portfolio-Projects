@@ -4,7 +4,7 @@
 
 ### Project Demo
 
-🔗 **Streamlit App Link :** 
+🔗 **Streamlit App Link :** https://aerometrics.streamlit.app/
 
 ![Streamlit app demo](assets/demo.gif)
 
